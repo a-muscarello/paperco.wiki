@@ -20,4 +20,4 @@ I adopted code from W3 school to create my social media icons.
 
 ### Flexbox
 
-Getting the flexbox to work the way I wanted was very challenging.
+Getting the flexbox to work the way I wanted was very challenging. Google provided a lot of information.
