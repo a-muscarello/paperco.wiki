@@ -1,6 +1,6 @@
-paperco (logo.png)
+![](images/logo.png)
 
-# Welcome to the PaperCo wiki!
+# Welcome to the The Faike Paper Company wiki!
 
 We practice corporate social and environment responsibility.
 
